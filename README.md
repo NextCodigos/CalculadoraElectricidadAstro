@@ -57,5 +57,27 @@ El proyecto está construido utilizando un stack moderno y eficiente:
    npm run dev
    ```
 
+## 🌐 Despliegue en GitHub Pages
+
+Para publicar la aplicación en GitHub Pages:
+
+1. Instala la dependencia `gh-pages`:
+   ```bash
+   npm install gh-pages --save-dev
+   ```
+
+2. Añade en `package.json`:
+   - `"homepage": "https://<usuario>.github.io/<repositorio>"`
+   - En `scripts`: `"predeploy": "npm run build"` y `"deploy": "gh-pages -d dist"`
+
+3. Configura `vite.config.ts` añadiendo `base: '/<repositorio>/'`.
+
+4. Ejecuta el despliegue:
+   ```bash
+   npm run deploy
+   ```
+
+5. En GitHub, ve a **Settings > Pages** y selecciona la rama `gh-pages`.
+
 ---
 *Desarrollado para optimizar el flujo de trabajo del profesional eléctrico.*
