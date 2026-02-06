@@ -1,58 +1,61 @@
-# Project Build Guide
+# ElectroTools Pro ⚡
 
-## Tech Stack
+**ElectroTools Pro** es una aplicación web profesional diseñada para electricistas, ingenieros y técnicos del sector eléctrico. Ofrece un conjunto de herramientas de cálculo precisas basadas en el **Reglamento Electrotécnico de Baja Tensión (REBT)** y un sistema integral para la gestión y diagnóstico de averías.
 
-This project is built using the following technologies:
+## 🚀 Características Principales
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### 🧮 Calculadoras Técnicas (Normativa REBT)
+Herramientas especializadas para el dimensionamiento y protección de instalaciones:
 
-## Prerequisites
+- **Cálculo de Sección de Cables**: 
+  - Determina la sección recomendada (mm²) basándose en potencia, distancia, tensión (Monofásica 230V / Trifásica 400V) y material.
+  - Verifica la caída de tensión (3%) y la intensidad máxima admisible.
+  - Validez del cálculo según normativa.
 
-Make sure your system has Node.js and npm installed.
+- **Selección de Magnetotérmicos**: 
+  - Calcula la corriente nominal y recomienda el calibre comercial adecuado.
+  - Sugiere la curva de disparo (B, C, D) según el tipo de carga (resistiva, general, motores).
+  - Aplica factores de seguridad configurables.
 
-We recommend using nvm to install Node.js: [nvm Installation Guide](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Selección de Diferenciales**: 
+  - Recomienda la sensibilidad (30mA, 300mA, etc.) y el tipo de diferencial (AC, A, B).
+  - Adaptado a diferentes entornos: Residencial, Industrial, Médico e Informático (IT).
 
-## Install Dependencies
+### 🛠️ Gestión de Averías (Fault Management)
+Un sistema robusto para documentar y consultar incidencias eléctricas:
 
-```sh
-npm install
-```
+- **Base de Conocimiento**: Catálogo predefinido de averías comunes (cortocircuitos, fugas a tierra, fallos de motor, etc.).
+- **Detalles Técnicos**: Cada ficha incluye descripción, severidad, síntomas, herramientas necesarias y solución paso a paso.
+- **Búsqueda y Filtrado**: Potente buscador por texto y filtros por categoría (Eléctrica, Protección, Cableado, Cuadro, Motor) y nivel de severidad.
+- **Personalización**: Funcionalidad CRUD completa (Crear, Leer, Actualizar, Borrar) para registrar nuevas experiencias y soluciones.
+- **Persistencia**: Almacenamiento local (LocalStorage) para conservar tus datos personalizados.
 
-## Development Server
+## 💻 Tecnologías Utilizadas
 
-Start the development server with hot reload and instant preview:
+El proyecto está construido utilizando un stack moderno y eficiente:
 
-```sh
-npm run dev
-```
+- **Frontend**: React con TypeScript para una interfaz robusta y tipada.
+- **Estilos**: Tailwind CSS para un diseño responsive y profesional.
+- **Componentes UI**: Shadcn UI para elementos de interfaz accesibles y estéticos (Cards, Dialogs, Tabs, Toasts).
+- **Iconos**: Lucide React.
+- **Navegación**: React Router DOM.
 
-## Build Project
+## 📦 Instalación y Uso
 
-Build for production:
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/tu-usuario/electrotools-pro.git
+   ```
 
-```sh
-npm run build
-```
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
 
-## Preview Build
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
 
-Preview the built project:
-
-```sh
-npm run preview
-```
-
-## Project Structure
-
-```
-src/
-├── components/     # UI Components
-├── pages/         # Page Components
-├── hooks/         # Custom Hooks
-├── lib/           # Utility Library
-└── main.tsx       # Application Entry Point
-```
+---
+*Desarrollado para optimizar el flujo de trabajo del profesional eléctrico.*
